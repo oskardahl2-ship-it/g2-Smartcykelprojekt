@@ -1,0 +1,10 @@
+# Dette er en kommentar og bliver ignoreret af Apache
+php_flag display_errors On
+# Midlertidigt slået fra, så jeg kan teste udefra:
+<Files "index.php">
+    #Require ip 192.168.10.0/26 127.0.0.1
+</Files>
+
+<Files "get.php">
+    Require all granted
+</Files>
